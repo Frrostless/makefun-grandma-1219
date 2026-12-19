@@ -5,12 +5,12 @@ a grandmother understands it and laughs, to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The
 line was picked from a 16-candidate pool across five premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 4 of 5, hospital computers awake.
+champion last. This revision: 5 of 5, champion, the shoes were me.
 """
 
 import os
 
-LINE = "I keep the hospital's computers awake so the doctors can finally get some sleep."
+LINE = "I decide which ads follow you around the internet; yes, Grandma, the shoes were me."
 
 
 def main() -> None:
